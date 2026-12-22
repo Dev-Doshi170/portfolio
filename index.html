@@ -110,16 +110,16 @@
       <h2>Contact</h2>
       <div class="items">
         <p>Send a message here, or write to <a href="mailto:devdoshi023@gmail.com">devdoshi023@gmail.com</a>.</p>
-        <form action="https://formsubmit.co/devdoshi023@gmail.com" method="post">
+        <form action="https://api.web3forms.com/submit" method="post">
           <label>Name <input name="name" autocomplete="name" maxlength="100" required></label>
           <label>Email <input name="email" type="email" autocomplete="email" maxlength="200" required></label>
           <label>Message <textarea name="message" rows="6" maxlength="5000" required></textarea></label>
-          <input type="hidden" name="_subject" value="New message from your portfolio">
-          <input type="hidden" name="_template" value="table">
-          <label class="trap" aria-hidden="true">Leave empty <input name="_honey" tabindex="-1" autocomplete="off"></label>
+          <input type="hidden" name="access_key" value="efb6a6f9-1157-4f90-b3bd-3a5fc2b9bde0">
+          <input type="hidden" name="subject" value="New message from your portfolio">
+          <label class="trap" aria-hidden="true">Leave empty <input type="checkbox" name="botcheck" tabindex="-1"></label>
           <button>Send message</button>
           <p id="status" role="status"></p>
-          <p class="note">Messages are delivered by <a href="https://formsubmit.co">FormSubmit</a>.</p>
+          <p class="note">Messages are delivered by <a href="https://web3forms.com">Web3Forms</a>.</p>
         </form>
       </div>
     </section>

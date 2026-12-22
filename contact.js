@@ -12,16 +12,16 @@ form.addEventListener("submit", async (event) => {
   event.preventDefault();
   if (button.disabled) return;
   const data = Object.fromEntries(new FormData(form));
-  if (data._honey) return;
+  if (data.botcheck) return;
   button.disabled = true;
   button.textContent = "Sending…";
   show("");
   try {
-    const res = await fetch(form.action.replace("formsubmit.co/", "formsubmit.co/ajax/"), {
+    const res = await fetch(form.action, {
       method: "POST",
       headers: { "content-type": "application/json", accept: "application/json" },
       body: JSON.stringify(data),
-      signal: AbortSignal.timeout(45000),
+      signal: AbortSignal.timeout(30000),
     });
     const body = await res.json();
     if (!res.ok || String(body.success) !== "true") throw new Error(body.message);
