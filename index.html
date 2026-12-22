@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dev Doshi, Full Stack Developer</title>
+  <meta name="description" content="Dev Doshi is a full stack developer in Ahmedabad, India, building web, mobile and AI products with TypeScript, React, React Native and Node.js.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dev Doshi, Full Stack Developer">
+  <meta property="og:description" content="Web, mobile and AI products with TypeScript, React, React Native and Node.js.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="contact.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="name" href="#main">Dev Doshi</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="intro">
+      <h1>I build web, mobile and AI products, from the database to the interface.</h1>
+      <p>I'm a full stack developer with 3 years of experience in TypeScript, React, Next.js, React Native and Node.js. I specialise in production AI: retrieval pipelines, MCP servers and real-time streaming.</p>
+      <p class="links">
+        <a href="#contact">Get in touch</a>
+        <a href="https://github.com/Dev-Doshi170">GitHub</a>
+        <a href="https://www.linkedin.com/in/dev-doshi-2002">LinkedIn</a>
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="items">
+        <article>
+          <h3>GConf.ai</h3>
+          <p>A multi-tenant conversational AI platform. Each site gets its own assistant in an embeddable chat widget, with streaming replies and conversation memory.</p>
+          <ul>
+            <li>Built a RAG pipeline with web crawling, document parsing and sentence-level grounding.</li>
+            <li>Added tool-calling workflows for calendar sync, lead capture and voice.</li>
+            <li>Ran MCP tools in an isolated runtime, using Redis turn locks and BullMQ queues.</li>
+          </ul>
+          <p class="tech">TypeScript, Node.js, Express, React, Next.js, Supabase, Redis</p>
+        </article>
+        <article>
+          <h3>Clean Connect</h3>
+          <p>An on-demand home-services platform where customers book service providers. I designed, built and integrated the core booking workflow in 11 days.</p>
+        </article>
+        <article>
+          <h3>Container Yard Management System</h3>
+          <p>A logistics app for container yards. I built key features supporting container movement and day-to-day yard operations.</p>
+          <p class="tech">React Native</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="items">
+        <article>
+          <h3>Software Developer, Zignuts Technolab</h3>
+          <p class="when">February 2026 to present</p>
+          <p>Web and mobile applications in React, React Native and Next.js, with reusable UI components and Supabase on the backend.</p>
+        </article>
+        <article>
+          <h3>App Developer, Qpaix Infitech</h3>
+          <p class="when">July 2024 to January 2026</p>
+          <p>Cross-platform Android and iOS apps in React Native, with REST API integration and Redux state management.</p>
+        </article>
+        <article>
+          <h3>Full Stack Web Development, Epistic Technologies</h3>
+          <p class="when">January 2024 to July 2024</p>
+          <p>Full stack web applications with PostgreSQL, Express, React and Node.js, plus contributions to React Native projects.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="items">
+        <div><dt>Web and mobile</dt><dd>TypeScript, JavaScript, React, Next.js, React Native, Tailwind CSS</dd></div>
+        <div><dt>Backend</dt><dd>Node.js, Express, Supabase, PostgreSQL, Redis, BullMQ, SSE, Socket.io</dd></div>
+        <div><dt>AI</dt><dd>OpenAI, Claude and Gemini SDKs, RAG, document parsing, MCP, prompt engineering</dd></div>
+      </dl>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="items">
+        <article>
+          <h3>Bachelor of Engineering, Computer Engineering</h3>
+          <p class="when">2021 to 2024</p>
+          <p>SAL Institute of Technology &amp; Engineering Research</p>
+        </article>
+        <article>
+          <h3>Diploma, Computer Engineering</h3>
+          <p class="when">2018 to 2021</p>
+          <p>L.J. Polytechnic</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="items">
+        <p>Send a message here, or write to <a href="mailto:devdoshi023@gmail.com">devdoshi023@gmail.com</a>.</p>
+        <form action="https://formsubmit.co/devdoshi023@gmail.com" method="post">
+          <label>Name <input name="name" autocomplete="name" maxlength="100" required></label>
+          <label>Email <input name="email" type="email" autocomplete="email" maxlength="200" required></label>
+          <label>Message <textarea name="message" rows="6" maxlength="5000" required></textarea></label>
+          <input type="hidden" name="_subject" value="New message from your portfolio">
+          <input type="hidden" name="_template" value="table">
+          <label class="trap" aria-hidden="true">Leave empty <input name="_honey" tabindex="-1" autocomplete="off"></label>
+          <button>Send message</button>
+          <p id="status" role="status"></p>
+          <p class="note">Messages are delivered by <a href="https://formsubmit.co">FormSubmit</a>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>Dev Doshi, Ahmedabad, India</footer>
+</body>
+</html>
