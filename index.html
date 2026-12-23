@@ -1,130 +1,188 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dev Doshi, Full Stack Developer</title>
-  <meta name="description" content="Dev Doshi is a full stack developer in Ahmedabad, India, building web, mobile and AI products with TypeScript, React, React Native and Node.js.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Dev Doshi, Full Stack Developer">
-  <meta property="og:description" content="Web, mobile and AI products with TypeScript, React, React Native and Node.js.">
-  <meta name="color-scheme" content="light dark">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="contact.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dev Doshi, passed with grace</title>
+<meta name="description" content="The story of Dev Doshi, from grace marks in 10th maths to Software Development Engineer: web, mobile and AI products with TypeScript, React, React Native and Node.js.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dev Doshi, passed with grace">
+<meta property="og:description" content="An interactive story portfolio: web, mobile and AI products with TypeScript, React, React Native and Node.js.">
+<meta name="theme-color" content="#2443d8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&family=Kalam:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="story.js" defer></script>
+<script src="contact.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <a class="name" href="#main">Dev Doshi</a>
-    <nav aria-label="Main">
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<div class="story" id="story">
+  <nav aria-label="Main"><a href="#top">Dev Doshi</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  <div class="stage" id="stage" aria-hidden="true">
+    <svg id="back"></svg><svg id="props"></svg>
+  </div>
+  <div class="soil" id="stops" role="group" aria-label="Chapters"></div>
 
-  <main id="main">
-    <section class="intro">
-      <h1>I build web, mobile and AI products, from the database to the interface.</h1>
-      <p>I'm a full stack developer with 3 years of experience in TypeScript, React, Next.js, React Native and Node.js. I specialise in production AI: retrieval pipelines, MCP servers and real-time streaming.</p>
-      <p class="links">
-        <a href="#contact">Get in touch</a>
-        <a href="https://github.com/Dev-Doshi170">GitHub</a>
-        <a href="https://www.linkedin.com/in/dev-doshi-2002">LinkedIn</a>
-      </p>
+  <main class="text" id="text">
+    <section id="top" data-s="0">
+      <p class="tag">Answer sheet · Subject: my career · Candidate: Dev Doshi</p>
+      <h1>I passed.<br><mark>Technically.</mark></h1>
+      <p>This is the story of a boy who needed <strong>grace marks in 10th maths</strong> and now gets paid to make computers do logic. Nobody is more surprised than the maths department.</p>
+      <div class="act"><button id="grace" type="button">Apply grace marks</button><span class="pen" id="gn" aria-live="polite">go on, someone did it for me</span></div>
+      <p><a href="#work">Skip the trauma, show me work</a></p>
     </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="items">
-        <article>
-          <h3>GConf.ai</h3>
-          <p>A multi-tenant conversational AI platform. Each site gets its own assistant in an embeddable chat widget, with streaming replies and conversation memory.</p>
-          <ul>
-            <li>Built a RAG pipeline with web crawling, document parsing and sentence-level grounding.</li>
-            <li>Added tool-calling workflows for calendar sync, lead capture and voice.</li>
-            <li>Ran MCP tools in an isolated runtime, using Redis turn locks and BullMQ queues.</li>
-          </ul>
-          <p class="tech">TypeScript, Node.js, Express, React, Next.js, Supabase, Redis</p>
-        </article>
-        <article>
-          <h3>Clean Connect</h3>
-          <p>An on-demand home-services platform where customers book service providers. I designed, built and integrated the core booking workflow in 11 days.</p>
-        </article>
-        <article>
-          <h3>Container Yard Management System</h3>
-          <p>A logistics app for container yards. I built key features supporting container movement and day-to-day yard operations.</p>
-          <p class="tech">React Native</p>
-        </article>
-      </div>
+    <section data-s="1">
+      <p class="tag">Q.1 · 10th standard</p>
+      <h2>Mathematics and I agreed to never speak again</h2>
+      <p>I passed 10th. The word "passed" is doing heavy lifting here, because maths came with <mark>grace marks</mark> attached. Somewhere an examiner looked at my paper, sighed, and chose kindness.</p>
+      <span class="pen">"Needs improvement." And a miracle.</span>
+      <button id="sigh" type="button">Make the examiner sigh</button>
     </section>
 
-    <section id="experience">
-      <h2>Experience</h2>
-      <div class="items">
-        <article>
-          <h3>Software Development Engineer, Zignuts Technolab</h3>
-          <p class="when">February 2026 to present</p>
-          <p>Web and mobile applications in React, React Native and Next.js, with reusable UI components and Supabase on the backend.</p>
-        </article>
-        <article>
-          <h3>Mobile Developer, Qpaix Infitech</h3>
-          <p class="when">July 2024 to January 2026</p>
-          <p>Cross-platform Android and iOS apps in React Native, with REST API integration and Redux state management.</p>
-        </article>
-        <article>
-          <h3>Junior Developer, Epistic Technologies</h3>
-          <p class="when">January 2024 to July 2024</p>
-          <p>Full stack web applications with PostgreSQL, Express, React and Node.js, plus contributions to React Native projects.</p>
-        </article>
-      </div>
+    <section data-s="2">
+      <p class="tag">Q.2 · The great escape</p>
+      <h2>12th board? No, thank you. I know myself</h2>
+      <p>Some people dream of 12th science. I did a quick, honest risk analysis and concluded I would not survive the board exam. So I took the <mark>diploma</mark> exit before the boards could find me.</p>
+      <span class="pen">first successful project: self-awareness</span>
+      <button id="dodge" type="button">Dodge the boards</button>
     </section>
 
-    <section id="skills">
-      <h2>Skills</h2>
-      <dl class="items">
-        <div><dt>Web and mobile</dt><dd>TypeScript, JavaScript, React, Next.js, Redux, Tailwind CSS, React Native, Android and iOS development, Kotlin</dd></div>
-        <div><dt>Backend</dt><dd>Node.js, Express, Supabase, PostgreSQL, MongoDB, Redis, BullMQ, SSE, Socket.io</dd></div>
-        <div><dt>AI</dt><dd>OpenAI, Claude and Gemini SDKs, RAG, document parsing, MCP, prompt engineering</dd></div>
-      </dl>
+    <section data-s="3">
+      <p class="tag">Q.3 · Diploma in Computer Engineering · 2018 – 2021 · L J Institute</p>
+      <h2>Plot twist: distinction</h2>
+      <p>The same boy. Grace marks boy. Finished his diploma <mark>with distinction</mark>. Relatives had to quickly prepare new dialogues.</p>
+      <p>Somewhere in here I met HTML. I wrote a tag, forgot to close it, and the whole page turned bold. Ups, downs, and a lot of refreshing later, I was hooked.</p>
+      <span class="pen">&lt;confidence&gt; (never closed)</span>
+      <button id="bold" type="button" aria-pressed="false">Forget to close a &lt;b&gt;</button>
     </section>
 
-    <section id="education">
-      <h2>Education</h2>
-      <div class="items">
-        <article>
-          <h3>Bachelor of Engineering, Computer Engineering</h3>
-          <p class="when">2021 to 2024</p>
-          <p>SAL Institute of Technology &amp; Engineering Research</p>
-        </article>
-        <article>
-          <h3>Diploma, Computer Engineering</h3>
-          <p class="when">2018 to 2021</p>
-          <p>L J Institute of Engineering and Technology (LJIET)</p>
-        </article>
-      </div>
+    <section data-s="4">
+      <p class="tag">Q.4 · B.Tech in Computer Engineering · 2021 – 2024 · SAL Institute</p>
+      <h2>Degree on one side, side hustles on the other</h2>
+      <p>Diploma done, I went for the B.Tech. Attending lectures alone felt too peaceful, so I started some <mark>side hustles</mark>. Sleep filed a complaint. It was ignored.</p>
+      <span class="pen">attendance: don't ask</span>
+      <div class="act"><button id="ignore" type="button">Ignore sleep's complaint</button><span id="ign" aria-live="polite"></span></div>
     </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <div class="items">
-        <p>Send a message here, or write to <a href="mailto:devdoshi023@gmail.com">devdoshi023@gmail.com</a>.</p>
-        <form action="https://api.web3forms.com/submit" method="post">
-          <label>Name <input name="name" autocomplete="name" maxlength="100" required></label>
-          <label>Email <input name="email" type="email" autocomplete="email" maxlength="200" required></label>
-          <label>Message <textarea name="message" rows="6" maxlength="5000" required></textarea></label>
-          <input type="hidden" name="access_key" value="efb6a6f9-1157-4f90-b3bd-3a5fc2b9bde0">
-          <input type="hidden" name="subject" value="New message from your portfolio">
-          <label class="trap" aria-hidden="true">Leave empty <input type="checkbox" name="botcheck" tabindex="-1"></label>
-          <button>Send message</button>
-          <p id="status" role="status"></p>
-          <p class="note">Messages are delivered by <a href="https://web3forms.com">Web3Forms</a>.</p>
-        </form>
-      </div>
+    <section id="work" data-s="5">
+      <h2 style="font-size:clamp(2.5rem,5.4vw,5rem)">The main paper: work experience</h2>
+      <p>Carries the most marks. No grace given, none required. Three companies, three very different kinds of chaos.</p>
+    </section>
+
+    <section data-s="5">
+      <div class="meta"><span>Level 1</span><span>Intern / Junior Developer</span><span>Jan 2024 – Jul 2024</span></div>
+      <h3>Epistic Technologies</h3>
+      <p>1 January 2024. While the world was making resolutions, I was making my first commit as an intern at a small company.</p>
+      <p>The dev floor had two kinds of people: <mark>.NET legends</mark>, ancient and powerful, and two interns who were the only ones around that knew what <code>console.log</code> was. Guess which side I was on.</p>
+      <p><strong>Actual work:</strong> full stack web apps with PostgreSQL, Express, React and Node.js, plus React Native on the side.</p>
+      <div class="term"><pre id="log" aria-live="polite">&gt; // press the button. it's how we debugged civilisation</pre><button type="button" id="cl">console.log()</button></div>
+      <span class="pen">learned: nobody is coming to help. Google is the senior.</span>
+    </section>
+
+    <section data-s="6">
+      <div class="meta"><span>Level 2</span><span>Mobile Developer</span><span>Jul 2024 – Jan 2026</span></div>
+      <h3>Qpaix Infitech</h3>
+      <p>I joined as a mobile developer. I looked around for the other mobile developers. I looked again. <mark>I was the mobile developer.</mark> All of them. The whole department.</p>
+      <p>Code review meant me, disagreeing with me. A bug in the app had exactly one suspect. And yet, for a year and a half, I survived.</p>
+      <p><strong>Actual work:</strong> Android and iOS apps in React Native, REST API integration and Redux.</p>
+      <div class="stats"><div><b>1</b>mobile developer</div><div><b>1</b>person to blame</div><div><b>~1.5 yrs</b>of survival mode</div></div>
+      <span class="pen">promoted to: entire team (self-appointed)</span>
+      <div class="act"><button id="look" type="button">Look for the others</button><strong id="found" aria-live="polite"></strong></div>
+    </section>
+
+    <section data-s="7">
+      <div class="meta"><span>Level 3</span><span>Software Development Engineer</span><span>Feb 2026 – now</span></div>
+      <h3>Zignuts Technolab</h3>
+      <p>Yes, there are literally <mark>nuts in the name</mark>. After being a one-man army, I walked into a place that warns you upfront.</p>
+      <p>I read the name, thought "these are my people", and stayed. The boy who ran from board exams now walks into production deployments on purpose.</p>
+      <p><strong>Actual work:</strong> web and mobile apps in React, React Native and Next.js, with Supabase on the backend.</p>
+      <span class="pen">fits in suspiciously well</span>
+      <button id="nuts" type="button">Release the nuts</button>
     </section>
   </main>
+</div>
 
-  <footer>Dev Doshi, Ahmedabad, India</footer>
+<section id="projects" class="band">
+  <div><h2>Practicals: things that actually run</h2><p style="margin-top:10px">Viva questions welcome.</p></div>
+
+  <article class="row">
+    <div>
+      <h3>GConf.ai</h3>
+      <p>A multi-tenant conversational AI platform with chat widgets you can embed. I built a RAG pipeline, tool-calling workflows (calendar sync, lead capture, voice) and MCP tools in an isolated runtime with Redis locks and BullMQ queues.</p>
+      <div class="meta"><span>TypeScript</span><span>Node.js</span><span>Express</span><span>React</span><span>Next.js</span><span>Supabase</span><span>Redis</span></div>
+      <span class="pen">the boy who feared one exam now grades a chatbot's answers</span>
+    </div>
+    <div class="toy" style="background:var(--cobalt)">
+      <svg viewBox="0 0 560 380" role="group" aria-label="Chat widget connected to three parts. Tap a part to send it a message.">
+        <g fill="none" stroke="#8fa4ff" stroke-width="5"><path id="w0" d="M190 190C250 190 240 66 300 66"/><path id="w1" d="M190 190H300"/><path id="w2" d="M190 190C250 190 240 314 300 314"/></g>
+        <rect x="14" y="30" width="180" height="320" rx="22" fill="#fff"/><path d="M14 74V52a22 22 0 0 1 22-22h136a22 22 0 0 1 22 22v22z" fill="#ff4b3e"/><circle cx="42" cy="52" r="9" fill="#fff"/>
+        <g id="chat"></g>
+        <g class="node" data-w="0" tabindex="0" role="button" aria-label="RAG pipeline"><rect x="300" y="28" width="246" height="76" rx="14" fill="#fff"/><text x="320" y="74" fill="#14104a">RAG pipeline</text></g>
+        <g class="node" data-w="1" tabindex="0" role="button" aria-label="Tool-calling workflows"><rect x="300" y="134" width="246" height="112" rx="14" fill="#fff"/><text x="320" y="170" fill="#14104a">Tool-calling workflows</text><text x="320" y="200" fill="#14104a" style="font-weight:400">calendar sync, lead</text><text x="320" y="225" fill="#14104a" style="font-weight:400">capture, voice</text></g>
+        <g class="node" data-w="2" tabindex="0" role="button" aria-label="MCP tools"><rect x="300" y="272" width="246" height="84" rx="14" fill="#fff"/><text x="320" y="307" fill="#14104a">MCP tools</text><text x="320" y="335" fill="#14104a" style="font-weight:400">isolated runtime</text></g>
+        <circle id="dot" r="11" fill="#ffd02e" cx="190" cy="190"/>
+      </svg>
+      <p style="margin-top:12px">Tap a part to send it a message.</p>
+    </div>
+  </article>
+
+  <article class="row">
+    <div>
+      <h3>Clean Connect</h3>
+      <p>On-demand home-services booking. I built and integrated the core booking workflow in <mark>11 days</mark>.</p>
+      <span class="pen">faster than I ever finished a maths paper</span>
+    </div>
+    <div class="toy wash"><div class="tiles" id="tiles"></div><div class="act"><button id="wipe" type="button" style="background:var(--deep);color:#fff">Clean all 11 days</button><span>Or wipe them yourself.</span></div></div>
+  </article>
+
+  <article class="row">
+    <div>
+      <h3>Container Yard Management System</h3>
+      <p>A React Native logistics app for container movement and yard operations.</p>
+      <span class="pen">moves containers, unlike my 10th maths marks</span>
+    </div>
+    <div class="toy yard"><div class="yardbox" id="yard"></div><p id="ytip" aria-live="polite">Tap a stack to lift a container.</p></div>
+  </article>
+</section>
+
+<footer class="band">
+  <div class="final">
+    <div class="sheet"><h2>Final marksheet</h2>
+      <table><thead><tr><th>Subject</th><th>Result</th></tr></thead><tbody>
+        <tr style="--n:1"><td>Mathematics (10th)</td><td>Pass, by grace</td></tr>
+        <tr style="--n:2"><td>Avoiding 12th boards</td><td>Outstanding</td></tr>
+        <tr style="--n:3"><td>Diploma, Computer Engineering</td><td>Distinction</td></tr>
+        <tr style="--n:4"><td>Being the only mobile developer</td><td>Survived</td></tr>
+        <tr style="--n:5"><td>Giving up</td><td>Absent</td></tr>
+      </tbody></table>
+    </div>
+    <div class="bye">
+      <svg id="wave" viewBox="-60 -150 130 152" aria-hidden="true"></svg>
+      <span class="pen">Examiner's remark: hire him before someone else does.</span>
+      <div class="act"><a class="btn" href="mailto:devdoshi023@gmail.com">Email me</a><a class="btn" href="https://github.com/Dev-Doshi170">GitHub</a><a class="btn" href="https://linkedin.com/in/dev-doshi-2002">LinkedIn</a></div>
+      <p>devdoshi023@gmail.com · Ahmedabad, India</p>
+    </div>
+  </div>
+  <div class="final end">
+  <section class="sheet flat" id="contact"><h2>Contact me</h2>
+    <form action="https://api.web3forms.com/submit" method="post">
+      <label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" maxlength="100" required>
+      <label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+      <label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="5" maxlength="5000" required></textarea>
+      <input type="hidden" name="access_key" value="efb6a6f9-1157-4f90-b3bd-3a5fc2b9bde0">
+      <input type="hidden" name="subject" value="New message from your portfolio">
+      <label class="trap" aria-hidden="true">Leave empty <input type="checkbox" name="botcheck" tabindex="-1"></label>
+      <button>Send message</button>
+      <p id="status" role="status"></p>
+      <p class="note">Messages are delivered by <a href="https://web3forms.com">Web3Forms</a>.</p>
+    </form>
+  </section>
+  <div class="syl"><h3>Syllabus covered</h3><ul id="syl"><li>TypeScript</li><li>JavaScript</li><li>React</li><li>Next.js</li><li>Redux</li><li>Tailwind</li><li>React Native</li><li>Kotlin</li><li>Node.js</li><li>Express</li><li>Supabase</li><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li><li>BullMQ</li><li>SSE</li><li>Socket.io</li><li>OpenAI, Claude and Gemini SDKs</li><li>RAG</li><li>document parsing</li><li>MCP</li><li>prompt engineering</li></ul></div>
+  </div>
+</footer>
+
 </body>
 </html>
