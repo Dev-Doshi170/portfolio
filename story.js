@@ -213,6 +213,8 @@ let busy=false;const send=g=>{if(busy)return;busy=true;if(msgs.at(-1))msgs.push(
     if(q<1)requestAnimationFrame(go);else{busy=false;msgs.push(1);msgs=msgs.slice(-6);chat()}};requestAnimationFrame(go)};
 document.querySelectorAll('.node').forEach(g=>{g.onclick=()=>send(g);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();send(g)}}});
 
+$('scan').onclick=()=>{const f=$('face');f.setAttribute('class','on');$('scan').disabled=true;$('scantip').textContent='Comparing on the phone…';setTimeout(()=>{f.setAttribute('class','done');$('scan').disabled=false;$('scan').textContent='Scan again';$('scantip').textContent='Match. You are present.'},calm?0:1400)};
+
 $('tiles').innerHTML=rep(11,i=>`<button type="button" aria-label="Clean day ${i+1}" class="${i<3?'ok':''}">${i+1}</button>`)+'<output id="days"></output>';
 const tiles=[...$('tiles').querySelectorAll('button')],count=()=>{const c=tiles.filter(t=>t.classList.contains('ok')).length;$('days').innerHTML=c+'<br>of 11';$('wipe').textContent=c===11?'Make a mess again':'Clean all 11 days'};count();
 tiles.forEach(t=>{t.onpointerenter=t.onclick=()=>{t.classList.add('ok');count()}});
