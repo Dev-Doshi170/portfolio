@@ -111,8 +111,8 @@
   <article class="row">
     <div>
       <h3>GConf.ai</h3>
-      <p>A multi-tenant conversational AI platform with chat widgets you can embed. I built a RAG pipeline, tool-calling workflows (calendar sync, lead capture, voice) and MCP tools in an isolated runtime with Redis locks and BullMQ queues.</p>
-      <div class="meta"><span>TypeScript</span><span>Node.js</span><span>Express</span><span>React</span><span>Next.js</span><span>Supabase</span><span>Redis</span></div>
+      <p>A multi-tenant conversational AI platform. I built two parts of it: the RAG pipeline, which reads a company's website and documents and checks every answer against them sentence by sentence, and the chat widget companies embed on their own sites, with live streaming and conversation memory.</p>
+      <div class="meta"><span>TypeScript</span><span>Node.js</span><span>Express</span><span>React</span><span>Next.js</span><span>Supabase</span></div>
       <span class="pen">the boy who feared one exam now grades a chatbot's answers</span>
     </div>
     <div class="toy" style="background:var(--cobalt)">
@@ -121,8 +121,8 @@
         <rect x="14" y="30" width="180" height="320" rx="22" fill="#fff"/><path d="M14 74V52a22 22 0 0 1 22-22h136a22 22 0 0 1 22 22v22z" fill="#ff4b3e"/><circle cx="42" cy="52" r="9" fill="#fff"/>
         <g id="chat"></g>
         <g class="node" data-w="0" tabindex="0" role="button" aria-label="RAG pipeline"><rect x="300" y="28" width="246" height="76" rx="14" fill="#fff"/><text x="320" y="74" fill="#14104a">RAG pipeline</text></g>
-        <g class="node" data-w="1" tabindex="0" role="button" aria-label="Tool-calling workflows"><rect x="300" y="134" width="246" height="112" rx="14" fill="#fff"/><text x="320" y="170" fill="#14104a">Tool-calling workflows</text><text x="320" y="200" fill="#14104a" style="font-weight:400">calendar sync, lead</text><text x="320" y="225" fill="#14104a" style="font-weight:400">capture, voice</text></g>
-        <g class="node" data-w="2" tabindex="0" role="button" aria-label="MCP tools"><rect x="300" y="272" width="246" height="84" rx="14" fill="#fff"/><text x="320" y="307" fill="#14104a">MCP tools</text><text x="320" y="335" fill="#14104a" style="font-weight:400">isolated runtime</text></g>
+        <g class="node" data-w="1" tabindex="0" role="button" aria-label="Live streaming"><rect x="300" y="134" width="246" height="112" rx="14" fill="#fff"/><text x="320" y="170" fill="#14104a">Live streaming</text><text x="320" y="200" fill="#14104a" style="font-weight:400">answers appear as</text><text x="320" y="225" fill="#14104a" style="font-weight:400">they are written</text></g>
+        <g class="node" data-w="2" tabindex="0" role="button" aria-label="Conversation memory"><rect x="300" y="272" width="246" height="84" rx="14" fill="#fff"/><text x="320" y="307" fill="#14104a">Memory</text><text x="320" y="335" fill="#14104a" style="font-weight:400">keeps the thread</text></g>
         <circle id="dot" r="11" fill="#ffd02e" cx="190" cy="190"/>
       </svg>
       <p style="margin-top:12px">Tap a part to send it a message.</p>
