@@ -3,192 +3,108 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dev Doshi, passed with grace</title>
-<meta name="description" content="The story of Dev Doshi, from grace marks in 10th maths to Software Development Engineer: web, mobile and AI products with TypeScript, React, React Native and Node.js.">
+<title>Dev Doshi, Software Development Engineer</title>
+<meta name="description" content="Software Development Engineer with 3 years of experience in TypeScript, React, React Native and Node.js. Open to relocation to Germany and the EU, and to remote roles.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Dev Doshi, passed with grace">
-<meta property="og:description" content="An interactive story portfolio: web, mobile and AI products with TypeScript, React, React Native and Node.js.">
+<meta property="og:title" content="Dev Doshi, Software Development Engineer">
+<meta property="og:description" content="Web, mobile and AI products with TypeScript, React, React Native and Node.js.">
 <meta name="theme-color" content="#2443d8">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,100..800&family=Kalam:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script src="story.js" defer></script>
+<link rel="stylesheet" href="home.css">
 <script src="contact.js" defer></script>
 </head>
 <body>
-<div class="story" id="story">
-  <nav aria-label="Main"><a href="#top">Dev Doshi</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
-  <div class="stage" id="stage" aria-hidden="true">
-    <svg id="back"></svg><svg id="props"></svg>
+<header class="wrap">
+  <nav aria-label="Main"><a href="/">Dev Doshi</a><a href="#story">Story</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <div class="hero">
+    <p class="role">Software Development Engineer</p>
+    <h1>I build web, mobile and AI products.</h1>
+    <p class="where">Ahmedabad, India · Open to Germany, the EU and remote</p>
+    <p class="actions">
+      <a class="btn primary" href="Dev-Doshi-CV.pdf" download>Download CV</a>
+      <a class="btn" href="mailto:devdoshi023@gmail.com">Email</a>
+      <a class="btn" href="https://github.com/Dev-Doshi170">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/dev-doshi-2002">LinkedIn</a>
+    </p>
   </div>
-  <div class="soil" id="stops" role="group" aria-label="Chapters"></div>
+</header>
 
-  <main class="text" id="text">
-    <section id="top" data-s="0">
-      <p class="tag">Answer sheet · Subject: my career · Candidate: Dev Doshi</p>
-      <h1>I passed.<br><mark>Technically.</mark></h1>
-      <p>This is the story of a boy who needed <strong>grace marks in 10th maths</strong> and now gets paid to make computers do logic. Nobody is more surprised than the maths department.</p>
-      <div class="act"><button id="grace" type="button">Apply grace marks</button><span class="pen" id="gn" aria-live="polite">go on, someone did it for me</span></div>
-      <p><a href="#work">Skip the trauma, show me work</a></p>
-    </section>
-
-    <section data-s="1">
-      <p class="tag">Q.1 · 10th standard</p>
-      <h2>Mathematics and I agreed to never speak again</h2>
-      <p>I passed 10th. The word "passed" is doing heavy lifting here, because maths came with <mark>grace marks</mark> attached. Somewhere an examiner looked at my paper, sighed, and chose kindness.</p>
-      <span class="pen">"Needs improvement." And a miracle.</span>
-      <button id="sigh" type="button">Make the examiner sigh</button>
-    </section>
-
-    <section data-s="2">
-      <p class="tag">Q.2 · The great escape</p>
-      <h2>12th board? No, thank you. I know myself</h2>
-      <p>Some people dream of 12th science. I did a quick, honest risk analysis and concluded I would not survive the board exam. So I took the <mark>diploma</mark> exit before the boards could find me.</p>
-      <span class="pen">first successful project: self-awareness</span>
-      <button id="dodge" type="button">Dodge the boards</button>
-    </section>
-
-    <section data-s="3">
-      <p class="tag">Q.3 · Diploma in Computer Engineering · 2018 – 2021 · L J Institute</p>
-      <h2>Plot twist: distinction</h2>
-      <p>The same boy. Grace marks boy. Finished his diploma <mark>with distinction</mark>. Relatives had to quickly prepare new dialogues.</p>
-      <p>Somewhere in here I met HTML. I wrote a tag, forgot to close it, and the whole page turned bold. Ups, downs, and a lot of refreshing later, I was hooked.</p>
-      <span class="pen">&lt;confidence&gt; (never closed)</span>
-      <button id="bold" type="button" aria-pressed="false">Forget to close a &lt;b&gt;</button>
-    </section>
-
-    <section data-s="4">
-      <p class="tag">Q.4 · B.Tech in Computer Engineering · 2021 – 2024 · SAL Institute</p>
-      <h2>Degree on one side, side hustles on the other</h2>
-      <p>Diploma done, I went for the B.Tech. Attending lectures alone felt too peaceful, so I started some <mark>side hustles</mark>. Sleep filed a complaint. It was ignored.</p>
-      <span class="pen">attendance: don't ask</span>
-      <div class="act"><button id="ignore" type="button">Ignore sleep's complaint</button><span id="ign" aria-live="polite"></span></div>
-    </section>
-
-    <section id="work" data-s="5">
-      <h2 style="font-size:clamp(2.5rem,5.4vw,5rem)">The main paper: work experience</h2>
-      <p>Carries the most marks. No grace given, none required. Three companies, three very different kinds of chaos.</p>
-    </section>
-
-    <section data-s="5">
-      <div class="meta"><span>Level 1</span><span>Intern / Junior Developer</span><span>Jan 2024 – Jul 2024</span></div>
-      <h3>Epistic Technologies</h3>
-      <p>1 January 2024. While the world was making resolutions, I was making my first commit as an intern at a small company.</p>
-      <p>The dev floor had two kinds of people: <mark>.NET legends</mark>, ancient and powerful, and two interns who were the only ones around that knew what <code>console.log</code> was. Guess which side I was on.</p>
-      <p><strong>Actual work:</strong> full stack web apps with PostgreSQL, Express, React and Node.js, plus React Native on the side.</p>
-      <div class="term"><pre id="log" aria-live="polite">&gt; // press the button. it's how we debugged civilisation</pre><button type="button" id="cl">console.log()</button></div>
-      <span class="pen">learned: nobody is coming to help. Google is the senior.</span>
-    </section>
-
-    <section data-s="6">
-      <div class="meta"><span>Level 2</span><span>Mobile Developer</span><span>Jul 2024 – Jan 2026</span></div>
-      <h3>Qpaix Infitech</h3>
-      <p>I joined as a mobile developer. I looked around for the other mobile developers. I looked again. <mark>I was the mobile developer.</mark> All of them. The whole department.</p>
-      <p>Code review meant me, disagreeing with me. A bug in the app had exactly one suspect. And yet, for a year and a half, I survived.</p>
-      <p><strong>Actual work:</strong> Android and iOS apps in React Native, with native Kotlin and Swift for on-device face matching and live location.</p>
-      <div class="stats"><div><b>1</b>mobile developer</div><div><b>1</b>person to blame</div><div><b>~1.5 yrs</b>of survival mode</div></div>
-      <span class="pen">promoted to: entire team (self-appointed)</span>
-      <div class="act"><button id="look" type="button">Look for the others</button><strong id="found" aria-live="polite"></strong></div>
-    </section>
-
-    <section data-s="7">
-      <div class="meta"><span>Level 3</span><span>Software Development Engineer</span><span>Feb 2026 – now</span></div>
-      <h3>Zignuts Technolab</h3>
-      <p>Yes, there are literally <mark>nuts in the name</mark>. After being a one-man army, I walked into a place that warns you upfront.</p>
-      <p>I read the name, thought "these are my people", and stayed. The boy who ran from board exams now walks into production deployments on purpose.</p>
-      <p><strong>Actual work:</strong> an event platform's AI assistant (MCP tools, RAG, live chat) in TypeScript, React, Next.js and Node.js.</p>
-      <span class="pen">fits in suspiciously well</span>
-      <button id="nuts" type="button">Release the nuts</button>
-    </section>
-  </main>
-</div>
-
-<section id="projects" class="band">
-  <div><h2>Practicals: things that actually run</h2><p style="margin-top:10px">Viva questions welcome.</p></div>
-
-  <article class="row">
-    <div>
-      <h3>AI event platform</h3>
-      <p>My current work at Zignuts: a multi-tenant platform for running events, with a built-in AI assistant. I built the MCP tools that let the assistant find, create and edit records, the chat panel you talk to it in, and the RAG pipeline that checks answers against their sources. Also two-way Google Calendar sync, and custom domains with Cloudflare.</p>
-      <div class="meta"><span>TypeScript</span><span>Node.js</span><span>Express</span><span>React</span><span>Next.js</span><span>MCP</span><span>RAG</span><span>Cloudflare</span></div>
-      <span class="pen">the boy who feared one exam now grades a chatbot's answers</span>
-    </div>
-    <div class="toy" style="background:var(--cobalt)">
-      <svg viewBox="0 0 560 380" role="group" aria-label="Assistant chat connected to three parts. Tap a part to send it a message.">
-        <g fill="none" stroke="#8fa4ff" stroke-width="5"><path id="w0" d="M190 190C250 190 240 66 300 66"/><path id="w1" d="M190 190H300"/><path id="w2" d="M190 190C250 190 240 314 300 314"/></g>
-        <rect x="14" y="30" width="180" height="320" rx="22" fill="#fff"/><path d="M14 74V52a22 22 0 0 1 22-22h136a22 22 0 0 1 22 22v22z" fill="#ff4b3e"/><circle cx="42" cy="52" r="9" fill="#fff"/>
-        <g id="chat"></g>
-        <g class="node" data-w="0" tabindex="0" role="button" aria-label="RAG pipeline"><rect x="300" y="28" width="246" height="76" rx="14" fill="#fff"/><text x="320" y="74" fill="#14104a">RAG pipeline</text></g>
-        <g class="node" data-w="1" tabindex="0" role="button" aria-label="MCP tools"><rect x="300" y="134" width="246" height="112" rx="14" fill="#fff"/><text x="320" y="170" fill="#14104a">MCP tools</text><text x="320" y="200" fill="#14104a" style="font-weight:400">find, create and</text><text x="320" y="225" fill="#14104a" style="font-weight:400">edit records</text></g>
-        <g class="node" data-w="2" tabindex="0" role="button" aria-label="Google Calendar"><rect x="300" y="272" width="246" height="84" rx="14" fill="#fff"/><text x="320" y="307" fill="#14104a">Google Calendar</text><text x="320" y="335" fill="#14104a" style="font-weight:400">syncs both ways</text></g>
-        <circle id="dot" r="11" fill="#ffd02e" cx="190" cy="190"/>
+<main class="wrap">
+  <section id="story">
+    <h2>My story in three chapters</h2>
+    <article class="chapter web">
+      <div class="words">
+        <p class="when">2024 · Epistic Technologies</p>
+        <h3>It started on the web.</h3>
+        <p>Full stack apps, from database to screen.</p>
+        <ul class="chips"><li>React</li><li>Node.js</li><li>PostgreSQL</li></ul>
+      </div>
+      <svg class="art" viewBox="0 0 440 300" role="img" aria-label="A web app in a browser window, connected to a database">
+        <rect class="card" x="50" y="40" width="340" height="220" rx="16"/>
+        <path class="soft" d="M50 84h340"/>
+        <circle class="accent" cx="76" cy="62" r="6"/><circle class="muted" cx="96" cy="62" r="6"/><circle class="muted" cx="116" cy="62" r="6"/>
+        <rect class="accent" x="76" y="108" width="120" height="14" rx="7"/>
+        <rect class="muted" x="76" y="138" width="180" height="10" rx="5"/>
+        <rect class="muted" x="76" y="160" width="150" height="10" rx="5"/>
+        <rect class="accent" x="76" y="196" width="90" height="34" rx="9"/>
+        <g class="float"><ellipse class="accent" cx="326" cy="150" rx="38" ry="13"/><path class="accent" d="M288 150v56c0 7 17 13 38 13s38-6 38-13v-56c0 7-17 13-38 13s-38-6-38-13z"/><path class="cut" d="M288 169c0 7 17 13 38 13s38-6 38-13M288 188c0 7 17 13 38 13s38-6 38-13"/></g>
       </svg>
-      <p style="margin-top:12px">Tap a part to send it a message.</p>
-    </div>
-  </article>
-
-  <article class="row">
-    <div>
-      <h3>CMMS, attendance app</h3>
-      <p>Built at Qpaix: your face marks your attendance. The matching runs on the phone itself, through Kotlin and Swift bridges to React Native, so no server has to compare faces. On Android, live location keeps sharing even if the app crashes.</p>
-      <div class="meta"><span>React Native</span><span>Kotlin</span><span>Swift</span><span>On-device AI</span></div>
-      <a class="btn" style="background:var(--cobalt);color:#fff" href="https://play.google.com/store/apps/details?id=com.qpaix.cmms">See it on Google Play</a>
-      <span class="pen">finally, an exam my face can pass</span>
-    </div>
-    <div class="toy" style="background:#0f9a8a">
-      <svg id="face" viewBox="0 0 560 330" aria-hidden="true">
-        <rect x="180" y="10" width="200" height="310" rx="28" fill="#14104a"/><rect x="192" y="24" width="176" height="282" rx="18" fill="#fff"/>
-        <circle cx="280" cy="140" r="58" fill="#ffd02e"/><path d="M222 134a58 58 0 0 1 116 0c-34-6-60-20-76-38-8 18-22 32-40 38z" fill="#14104a"/>
-        <circle cx="260" cy="146" r="6" fill="#14104a"/><circle cx="300" cy="146" r="6" fill="#14104a"/><path d="M260 168q20 16 40 0" fill="none" stroke="#14104a" stroke-width="5" stroke-linecap="round"/>
-        <path d="M206 92V72h20M354 92V72h-20M206 190v20h20M354 190v20h-20" fill="none" stroke="#0f9a8a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-        <rect class="scan" x="204" y="70" width="152" height="6" rx="3" fill="#ff4b3e"/>
-        <g class="pass"><rect x="214" y="236" width="132" height="44" rx="22" fill="#0f9a8a"/><path d="M262 258l12 12 24-26" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </article>
+    <article class="chapter mobile">
+      <div class="words">
+        <p class="when">2024 to 2026 · Qpaix Infitech</p>
+        <h3>Then it moved into pockets.</h3>
+        <p>Face-scan attendance that runs on the phone itself.</p>
+        <ul class="chips"><li>React Native</li><li>Kotlin</li><li>Swift</li></ul>
+      </div>
+      <svg class="art" viewBox="0 0 440 300" role="img" aria-label="A phone scanning a face, with live location tracking">
+        <rect class="card" x="150" y="12" width="140" height="276" rx="26"/>
+        <rect class="muted" x="196" y="26" width="48" height="8" rx="4"/>
+        <circle class="soft-fill" cx="220" cy="128" r="46"/>
+        <circle class="accent" cx="204" cy="120" r="5"/><circle class="accent" cx="236" cy="120" r="5"/>
+        <path class="line" d="M202 144q18 16 36 0"/>
+        <path class="line" d="M168 90V70h22M272 90V70h-22M168 170v20h22M272 170v20h-22"/>
+        <rect class="scan accent" x="166" y="76" width="108" height="4" rx="2"/>
+        <rect class="accent" x="178" y="222" width="84" height="34" rx="17"/><path class="tick" d="M208 239l8 8 16-17"/>
+        <g class="float"><path class="accent" d="M356 88c-18 0-30 13-30 29 0 22 30 49 30 49s30-27 30-49c0-16-12-29-30-29z"/><circle class="cut-fill" cx="356" cy="117" r="11"/></g>
+        <path class="trail" d="M44 232C90 232 70 170 130 168"/><circle class="accent" cx="44" cy="232" r="8"/>
       </svg>
-      <div class="act" style="margin-top:12px"><button id="scan" type="button" style="background:#fff;color:var(--deep)">Scan my face</button><span id="scantip" aria-live="polite">No server involved.</span></div>
-    </div>
-  </article>
+    </article>
+    <article class="chapter ai">
+      <div class="words">
+        <p class="when">2026 to now · Zignuts Technolab</p>
+        <h3>Now it talks back.</h3>
+        <p>An AI assistant inside an event platform.</p>
+        <ul class="chips"><li>RAG</li><li>MCP</li><li>Next.js</li></ul>
+      </div>
+      <svg class="art" viewBox="0 0 440 300" role="img" aria-label="A chat assistant connected to RAG, MCP tools and a calendar">
+        <path class="trail" d="M168 150C220 150 220 62 272 62M168 150h104M168 150c52 0 52 88 104 88"/>
+        <rect class="card" x="24" y="66" width="144" height="168" rx="18"/>
+        <rect class="muted" x="42" y="90" width="86" height="24" rx="12"/>
+        <rect class="accent" x="64" y="126" width="86" height="24" rx="12"/>
+        <rect class="muted" x="42" y="162" width="66" height="24" rx="12"/>
+        <g class="dots accent"><circle cx="52" cy="210" r="5"/><circle cx="70" cy="210" r="5"/><circle cx="88" cy="210" r="5"/></g>
+        <rect class="card" x="272" y="36" width="144" height="52" rx="12"/><text x="344" y="68">RAG</text>
+        <rect class="card" x="272" y="124" width="144" height="52" rx="12"/><text x="344" y="156">MCP tools</text>
+        <rect class="card" x="272" y="212" width="144" height="52" rx="12"/><text x="344" y="244">Calendar</text>
+      </svg>
+    </article>
+    <p class="next">Next chapter: your team. <a href="#contact">Say hello</a></p>
+  </section>
 
-  <article class="row">
-    <div>
-      <h3>Clean Connect</h3>
-      <p>On-demand home-services booking. I built and integrated the core booking workflow in <mark>11 days</mark>.</p>
-      <span class="pen">faster than I ever finished a maths paper</span>
-    </div>
-    <div class="toy wash"><div class="tiles" id="tiles"></div><div class="act"><button id="wipe" type="button" style="background:var(--deep);color:#fff">Clean all 11 days</button><span>Or wipe them yourself.</span></div></div>
-  </article>
+  <section class="extras" aria-label="More facts">
+    <div><b>3</b><span>years building products</span></div>
+    <div><b>11</b><span>days to build Clean Connect's booking flow</span></div>
+    <div><b>2024</b><span>Computer Engineering degree</span></div>
+  </section>
 
-  <article class="row">
-    <div>
-      <h3>Container Yard Management System</h3>
-      <p>A React Native logistics app for container movement and yard operations.</p>
-      <span class="pen">moves containers, unlike my 10th maths marks</span>
-    </div>
-    <div class="toy yard"><div class="yardbox" id="yard"></div><p id="ytip" aria-live="polite">Tap a stack to lift a container.</p></div>
-  </article>
-</section>
+  <section id="skills">
+    <h2>Toolbox</h2>
+    <ul class="chips big"><li>TypeScript</li><li>React</li><li>Next.js</li><li>React Native</li><li>Kotlin</li><li>Swift</li><li>Node.js</li><li>Express.js</li><li>PostgreSQL</li><li>Supabase</li><li>Redis</li><li>Cloudflare</li><li>RAG</li><li>MCP</li><li>OpenAI, Claude, Gemini</li><li>English (C1)</li></ul>
+  </section>
 
-<footer class="band">
-  <div class="final">
-    <div class="sheet"><h2>Final marksheet</h2>
-      <table><thead><tr><th>Subject</th><th>Result</th></tr></thead><tbody>
-        <tr style="--n:1"><td>Mathematics (10th)</td><td>Pass, by grace</td></tr>
-        <tr style="--n:2"><td>Avoiding 12th boards</td><td>Outstanding</td></tr>
-        <tr style="--n:3"><td>Diploma, Computer Engineering</td><td>Distinction</td></tr>
-        <tr style="--n:4"><td>Being the only mobile developer</td><td>Survived</td></tr>
-        <tr style="--n:5"><td>Giving up</td><td>Absent</td></tr>
-      </tbody></table>
-    </div>
-    <div class="bye">
-      <svg id="wave" viewBox="-60 -150 130 152" aria-hidden="true"></svg>
-      <span class="pen">Examiner's remark: hire him before someone else does.</span>
-      <div class="act"><a class="btn" href="mailto:devdoshi023@gmail.com">Email me</a><a class="btn" href="https://github.com/Dev-Doshi170">GitHub</a><a class="btn" href="https://linkedin.com/in/dev-doshi-2002">LinkedIn</a></div>
-      <p>devdoshi023@gmail.com · Ahmedabad, India</p>
-    </div>
-  </div>
-  <div class="final end">
-  <section class="sheet flat" id="contact"><h2>Contact me</h2>
+  <section id="contact">
+    <h2>Contact</h2>
     <form action="https://api.web3forms.com/submit" method="post">
       <label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" maxlength="100" required>
       <label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required>
@@ -196,14 +112,16 @@
       <input type="hidden" name="access_key" value="efb6a6f9-1157-4f90-b3bd-3a5fc2b9bde0">
       <input type="hidden" name="subject" value="New message from your portfolio">
       <label class="trap" aria-hidden="true">Leave empty <input type="checkbox" name="botcheck" tabindex="-1"></label>
-      <button>Send message</button>
+      <button class="btn primary">Send message</button>
       <p id="status" role="status"></p>
       <p class="note">Messages are delivered by <a href="https://web3forms.com">Web3Forms</a>.</p>
     </form>
   </section>
-  <div class="syl"><h3>Syllabus covered</h3><ul id="syl"><li>TypeScript</li><li>JavaScript</li><li>React</li><li>Next.js</li><li>Redux</li><li>Tailwind</li><li>React Native</li><li>Kotlin</li><li>Swift</li><li>Node.js</li><li>Express</li><li>Supabase</li><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li><li>BullMQ</li><li>SSE</li><li>Socket.io</li><li>OpenAI, Claude and Gemini SDKs</li><li>RAG</li><li>document parsing</li><li>MCP</li><li>Cloudflare</li><li>prompt engineering</li></ul></div>
-  </div>
-</footer>
+</main>
 
+<footer class="wrap">
+  <p>devdoshi023@gmail.com</p>
+  <p><a href="/story">The fun version</a></p>
+</footer>
 </body>
 </html>
